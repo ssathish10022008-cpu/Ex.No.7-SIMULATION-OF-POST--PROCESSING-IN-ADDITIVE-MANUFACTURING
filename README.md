@@ -54,8 +54,8 @@
 <img width="959" height="464" alt="image" src="https://github.com/user-attachments/assets/ea49725b-72ee-4bc1-be87-9f5ecb7f29da" />
 
 
-### Name:LAL RHIDHISHAN R
-### Register Number:212225100022
+### Name:SATHISH S
+### Register Number:212225040390
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
